@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>الإعلام الآلي | المزايا والمجالات</title>
+    <link href="https://fonts.googleapis.com/css2?selector family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Tajawal', 'Segoe UI', sans-serif;
+            background: linear-gradient(145deg, #f0f7ff 0%, #e9f0fa 100%);
+            color: #1a2c3e;
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+
+        /* container */
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 25px;
+        }
+
+        /* header */
+        header {
+            background: linear-gradient(135deg, #0b2b3b, #0a4c6e);
+            color: white;
+            padding: 60px 0 80px;
+            text-align: center;
+            border-bottom-left-radius: 48px;
+            border-bottom-right-radius: 48px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            font-size: 3.2rem;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            margin-bottom: 18px;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+        }
+
+        .tagline {
+            font-size: 1.4rem;
+            opacity: 0.92;
+            max-width: 700px;
+            margin: 0 auto;
+            font-weight: 500;
+        }
+
+        /* cards & sections */
+        .section-title {
+            font-size: 2.2rem;
+            font-weight: 800;
+            margin: 50px 0 25px 0;
+            position: relative;
+            display: inline-block;
+            background: linear-gradient(120deg, #0a4c6e, #2c7da0);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: -12px;
+            right: 0;
+            width: 70px;
+            height: 4px;
+            background: #2c7da0;
+            border-radius: 3px;
+        }
+
+        .grid-2cols {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 35px;
+            margin: 35px 0 20px;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.85);
+            backdrop-filter: blur(2px);
+            border-radius: 40px;
+            padding: 30px 25px;
+            transition: all 0.3s ease;
+            box-shadow: 0 12px 28px rgba(0,0,0,0.05);
+            border: 1px solid rgba(255,255,255,0.6);
+        }
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 40px rgba(0, 30, 50, 0.15);
+            background: white;
+            border-color: #cbdbe6;
+        }
+        .card-icon {
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+        }
+        .card h3 {
+            font-size: 1.7rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: #0a4c6e;
+        }
+        .card p, .card li {
+            color: #2d4a65;
+            font-weight: 500;
+        }
+        .card ul {
+            list-style: none;
+            padding-right: 0;
+        }
+        .card li {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .card li::before {
+            content: "⚡";
+            font-size: 1.2rem;
+            color: #f4b942;
+        }
+
+        /* special badge */
+        .mag-badge {
+            background: #ffeed9;
+            border-right: 6px solid #f4b942;
+        }
+
+        .btn-outline {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 24px;
+            background: transparent;
+            border: 2px solid #2c7da0;
+            border-radius: 60px;
+            font-weight: bold;
+            color: #0a4c6e;
+            transition: 0.2s;
+            text-decoration: none;
+        }
+        .btn-outline:hover {
+            background: #2c7da0;
+            color: white;
+        }
+
+        /* Hero stats / callout */
+        .hero-stats {
+            background: #ffffffcc;
+            border-radius: 60px;
+            padding: 20px 30px;
+            margin: 30px 0 20px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            gap: 20px;
+            backdrop-filter: blur(8px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        .stat {
+            text-align: center;
+        }
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 800;
+            color: #0f6b8c;
+        }
+
+        footer {
+            background: #0b2b3b;
+            color: #cbdbe6;
+            text-align: center;
+            padding: 35px 20px;
+            margin-top: 70px;
+            border-top-left-radius: 48px;
+            border-top-right-radius: 48px;
+        }
+
+        @media (max-width: 780px) {
+            h1 { font-size: 2.2rem; }
+            .tagline { font-size: 1.1rem; }
+            .section-title { font-size: 1.8rem; }
+        }
+
+        .glow-text {
+            background: linear-gradient(135deg, #1e6f5c, #289672);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            font-weight: 800;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <h1>🖥️ الإعلام الآلي <br> مزايا لا نهائية & مجالات واعدة</h1>
+        <p class="tagline">حيث تلتقي التكنولوجيا بالإبداع .. رحلة في عالم المعلوماتية الرقمية</p>
+        <div class="hero-stats">
+            <div class="stat"><span class="stat-number">+45%</span><br>نمو وظائف التقنية سنوياً</div>
+            <div class="stat"><span class="stat-number">10+</span><br>مجالات رئيسية</div>
+            <div class="stat"><span class="stat-number">مستقبل</span><br>الذكاء الاصطناعي وإنترنت الأشياء</div>
+        </div>
+    </div>
+</header>
+
+<main class="container">
+    <!-- قسم المزايا -->
+    <div>
+        <h2 class="section-title">✨ أبرز مزايا الإعلام الآلي</h2>
+        <div class="grid-2cols">
+            <div class="card">
+                <div class="card-icon">🚀</div>
+                <h3>سرعة فائقة في المعالجة</h3>
+                <p>إنجاز ملايين العمليات الحسابية في الثانية، أتمتة المهام الروتينية، وتقليل زمن الاستجابة في النظام والخدمات.</p>
+                <ul style="margin-top: 15px;">
+                    <li>معالجة البيانات الضخمة (Big Data)</li>
+                    <li>تحليلات فورية للقرارات الذكية</li>
+                </ul>
+            </div>
+            <div class="card">
+                <div class="card-icon">🎯</div>
+                <h3>دقة متناهية & تقليل الأخطاء</h3>
+                <p>الأنظمة المؤتمتة تقلل الأخطاء البشرية بشكل كبير، وتوفر نتائج موثوقة في المجالات الحساسة كالطب والصناعة.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">🌍</div>
+                <h3>اتصال عالمي & لامركزية</h3>
+                <p>الإنترنت، الحوسبة السحابية، وتقنيات البلوكتشين جعلت العالم قرية صغيرة – إمكانية العمل والتعلم من أي مكان.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">⚙️</div>
+                <h3>أتمتة شاملة & توفير للجهد</h3>
+                <p>روبوتات العمليات، خطوط الإنتاج الذكية، وأنظمة CRM تسهل إدارة الأعمال وتقلل التكاليف التشغيلية.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- مجال المجلات + إضافات -->
+    <div>
+        <h2 class="section-title">📚 مجالات الإعلام الآلي الرئيسية</h2>
+        <div class="grid-2cols">
+            <div class="card mag-badge">
+                <div class="card-icon">🤖</div>
+                <h3>الذكاء الاصطناعي & تعلّم الآلة</h3>
+                <p>تصميم أنظمة تحاكي الذكاء البشري: رؤية حاسوبية، معالجة لغوية طبيعية، روبوتات ذاتية التعلم.</p>
+                <a href="#" class="btn-outline" onclick="alert('🌟 مجال الذكاء الاصطناعي أحد أسرع المجالات نمواً، ويشمل مجلات مرموقة مثل IEEE Transactions on Pattern Analysis و Journal of AI Research')">اقرأ عن الأبحاث ←</a>
+            </div>
+            <div class="card">
+                <div class="card-icon">🌐</div>
+                <h3>تطوير الويب & التطبيقات</h3>
+                <p>بناء منصات رقمية، تطبيقات الهواتف، التجارة الإلكترونية، وتجربة المستخدم (UX/UI).</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">🔐</div>
+                <h3>أمن المعلومات & السيبرانية</h3>
+                <p>حماية البنية التحتية الرقمية، اختبار الاختراق، تشفير البيانات، والاستجابة للحوادث.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">☁️</div>
+                <h3>الحوسبة السحابية & البيانات الضخمة</h3>
+                <p>AWS, Azure, تحليلات البيانات، وهندسة البيانات. مجلات علمية: Big Data Research, Cloud Computing Review.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">📱</div>
+                <h3>إنترنت الأشياء (IoT)</h3>
+                <p>ربط الأجهزة الذكية، الاستشعار عن بعد، المدن الذكية، السيارات ذاتية القيادة – أحدث اتجاهات الثورة الصناعية الرابعة.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">🎮</div>
+                <h3>الوسائط المتعددة & الألعاب</h3>
+                <p>تصميم جرافيك، محاكاة ثلاثية الأبعاد، الواقع الافتراضي والمعزز، وتطوير محركات الألعاب.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- مجلات علمية موصى بها -->
+    <div style="background: linear-gradient(110deg, #eef3fc, #ffffff); border-radius: 55px; padding: 40px 30px; margin: 50px 0;">
+        <h2 class="section-title" style="margin-top: 0;">📖 أبرز المجلات العلمية في الإعلام الآلي</h2>
+        <div class="grid-2cols" style="margin-top: 10px;">
+            <div class="card" style="background: white;">
+                <h3>📘 ACM Computing Surveys</h3>
+                <p>مجلة مراجعات شاملة - أعلى تأثير في مجالات الحوسبة، تغطي كل فروع الإعلام الآلي من نظرية إلى تطبيقات حديثة.</p>
+                <small>✓ عامل التأثير: مرتفع جداً | تُنشر بواسطة ACM</small>
+            </div>
+            <div class="card" style="background: white;">
+                <h3>📗 IEEE Transactions on Computers</h3>
+                <p>تتخصص في هندسة الحاسوب، المعماريات، الأنظمة المدمجة، والحوسبة عالية الأداء.</p>
+            </div>
+            <div class="card" style="background: white;">
+                <h3>📕 Journal of Machine Learning Research (JMLR)</h3>
+                <p>المرجع الأهم لعلم تعلم الآلة، يضم أبحاثاً في الخوارزميات والنماذج الإحصائية والتعلم العميق.</p>
+            </div>
+            <div class="card" style="background: white;">
+                <h3>📙 مجلة الاتصالات السعودية للحاسبات والمعلومات</h3>
+                <p>دورية علمية محكمة (SJCET) تغطي الأمن السيبراني، الذكاء الاصطناعي، وإنترنت الأشياء – بالعربية والإنجليزية.</p>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 30px;">
+            <a href="#" onclick="alert('🔗 الروابط المباشرة: \n- ACM DL: https://dl.acm.org/ \n- IEEE Xplore: https://ieeexplore.ieee.org/ \n- Springer Computing Journals')" class="btn-outline" style="background:#0a4c6e; color:white; border: none; padding: 12px 28px;">تصفح قواعد البيانات العلمية ←</a>
+        </div>
+    </div>
+
+    <!-- مزايا إضافية تفاعلية -->
+    <div style="margin: 50px 0 30px;">
+        <h2 class="section-title">💡 لماذا تختار دراسة الإعلام الآلي؟</h2>
+        <div class="grid-2cols">
+            <div class="card">
+                <ul style="list-style: none; padding: 0;">
+                    <li style="margin-bottom: 16px;">✅ فرص عمل عالمية بمستويات دخل مرتفعة</li>
+                    <li style="margin-bottom: 16px;">✅ المرونة – العمل عن بعد، حرية الإبداع، وريادة الأعمال الرقمية</li>
+                    <li style="margin-bottom: 16px;">✅ تأثير مباشر على صحة، تعليم، وترفيه البشرية</li>
+                    <li style="margin-bottom: 16px;">✅ مجالات حديثة مثل الميتافيرس، البلوكتشين والحوسبة الكمومية.</li>
+                </ul>
+            </div>
+            <div class="card" style="background: linear-gradient(145deg, #e2f0f5, white);">
+                <div class="card-icon">🧠</div>
+                <h3>تطوير المهارات العقلية</h3>
+                <p>تعلم الإعلام الآلي ينمي التفكير المنطقي، حل المشكلات، والإبداع التقني الذي يمكن تطبيقه في أي مجال.</p>
+                <p style="margin-top: 12px;"><strong>🌟 إحصائية:</strong> 87% من الوظائف الجديدة بحاجة لمهارات رقمية بحلول 2030.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- رابط التحميل أو الرابط الرقمي للموقع (محاكاة) -->
+    <div style="text-align: center; background: #0a4c6e10; border-radius: 80px; padding: 20px 25px; margin: 40px 0;">
+        <p style="font-size: 1.3rem; font-weight: bold;">🔗 الرابط الخاص بالموقع (متاح محلياً)</p>
+        <code style="background: #ffffffdd; padding: 12px 22px; border-radius: 48px; font-size: 1.1rem; display: inline-block; margin: 10px 0; border: 1px solid #ccc;">https://your-server.com/advantages-it.html</code>
+        <p style="color: #2c5a6e;">⭐ يمكنك الآن رفع هذا الملف على أي استضافة مثل Netlify, GitHub Pages أو Vercel وتحصل على رابط مباشر خاص بك.</p>
+        <button onclick="copyLink()" style="background: #0a4c6e; border: none; color: white; padding: 8px 24px; border-radius: 50px; cursor: pointer; margin-top: 10px; font-family: inherit;">📋 نسخ الرابط التوضيحي</button>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p>© 2025 بوابة الإعلام الآلي — جميع الحقوق محفوظة | محتوى تعريفي بمزايا ومجالات المستقبل الرقمي</p>
+        <p style="margin-top: 12px; font-size: 0.9rem;">🖥️ مراجع: ACM، IEEE، مجلات علمية محكمة، تقارير الـ IT Sector 2025</p>
+        <p style="margin-top: 12px;">📍 تم التصميم بأسلوب عصري لتعزيز المعرفة الرقمية باللغة العربية</p>
+    </div>
+</footer>
+
+<script>
+    function copyLink() {
+        let dummy = document.createElement("input");
+        let textToCopy = "https://your-domain.com/informatique-avantages.html";
+        document.body.appendChild(dummy);
+        dummy.value = textToCopy;
+        dummy.select();
+        document.execCommand("copy");
+        document.body.removeChild(dummy);
+        alert("✅ تم نسخ الرابط التجريبي: " + textToCopy + "\nبعد رفع الموقع على استضافة حقيقية يصبح الرابط فعالاً.");
+    }
+
+    // تأثير بسيط عند تحميل الصفحة
+    document.addEventListener("DOMContentLoaded", function() {
+        console.log("موقع مزايا الإعلام الآلي جاهز - محتوى شامل ومجلات علمية");
+    });
+</script>
+</body>
+</html>
